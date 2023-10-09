@@ -1,12 +1,8 @@
 __Création du compte__
-* Firebase Auth
-* Demander s'il faut générer une paire de clé ou importer avec un code QR.
-* Enregistrer dans le secure storage
-* Afficher un message pour indiquer que si l'application est désinstallée, les données seront perdues.
-* Afficher un code QR pour récupérer la clé privée
+* Firebase Auth, email et mot de passe.
 
 __Authentification__
-* Firebase Auth
+* Firebase Auth, email et mot de passe.
 
 __Création d'une liste__
 * Génération d'une clé publique et d'une clé privée.
